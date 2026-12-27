@@ -1,7 +1,7 @@
 import axios from 'axios';
 import { secureStorage } from './secureStorage';
 
-const API_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:5000/api';
+const API_URL = process.env.EXPO_PUBLIC_API_URL || 'https://context-api-6e8k.onrender.com/api';
 
 export const api = axios.create({
   baseURL: API_URL,

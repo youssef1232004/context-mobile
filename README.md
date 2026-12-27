@@ -179,7 +179,7 @@ In alignment with the Web and Desktop platforms, Context Mobile includes several
 ### Prerequisites
 - Node.js ≥ 18.x
 - Expo Go app on your physical device, OR an iOS Simulator / Android Emulator
-- The [Context API](https://github.com/Ahmed-ElKashif/Context-api) running locally on port `5000`
+- Internet access to the hosted [Context API](https://github.com/Ahmed-ElKashif/Context-api), or a local API on port `5000`
 
 ### 1. Install Dependencies
 
@@ -190,7 +190,7 @@ npm install
 
 ### 2. Configure Environment
 
-Create a `.env` file in the root:
+The app defaults to `https://context-api-6e8k.onrender.com/api`. To use a local API, create a `.env` file in the root:
 
 ```env
 EXPO_PUBLIC_API_URL=http://<YOUR_LOCAL_IP>:5000/api
